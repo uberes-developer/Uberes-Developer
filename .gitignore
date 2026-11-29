@@ -5,7 +5,7 @@
 *.pem
 *.key
 secrets/
-. secrets/
+secrets/
 
 # Node / Next.js
 node_modules/
