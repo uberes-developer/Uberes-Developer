@@ -1,11 +1,41 @@
-# Web application
+# Uberes Web Application
 
-Reserved for the Next.js + TypeScript user experience.
+Initial deployable Next.js App Router foundation.
 
-Planned responsibilities:
-- Accessible responsive interface.
-- Authentication/session-aware navigation.
-- Conversation and task status presentation.
-- Clear confirmation and outcome display for consequential actions.
+## Requirements
 
-Do not place API secrets, privileged credentials, authorization logic or direct database access in browser code. The runnable app will be added after the foundation decisions and CI are agreed.
+- Node.js 20.9 or later.
+- npm, pnpm, yarn or bun.
+
+## Local development
+
+From this directory:
+
+```bash
+npm install
+npm run dev
+```
+
+Open http://localhost:3000.
+
+## Production build
+
+```bash
+npm run lint
+npm run build
+npm run start
+```
+
+## Vercel project settings
+
+When importing this repository into Vercel:
+
+- Framework Preset: **Next.js** (auto-detected).
+- Root Directory: **apps/web**.
+- Build Command: leave the detected default.
+- Install Command: leave the detected default.
+- Output Directory: leave the detected default.
+- Production Branch: keep **main**. This branch should only be promoted after review and approval.
+- Preview deployments: enable for development branches and pull requests.
+
+No environment variables are required for this static foundation page. Add secrets only through Vercel Project Settings after the relevant services have been selected. Never commit secrets to Git.
