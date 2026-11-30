@@ -1,6 +1,6 @@
 # Uberes — Developer Repository
 
-> **Status:** Foundation and architecture planning. No production application code has been implemented yet.
+> **Status:** Architecture foundation and initial web scaffold established. The Next.js web application builds and deploys successfully. Production application functionality and backend services remain to be implemented.
 
 This repository is the working home for the Uberes platform. The initial delivery establishes the architecture blueprint, engineering conventions, security baseline, delivery roadmap, and application boundaries before implementation begins.
 
@@ -35,7 +35,7 @@ These are proposed defaults, not final procurement or deployment decisions. See 
 
 ## Getting started
 
-This is currently a documentation/scaffolding branch. There is no runnable application yet. Read in this order:
+This repository contains the initial Next.js web scaffold in apps/web, alongside the architecture documentation and implementation planning. The web scaffold is deployable, but it is not yet a production application. Backend services, business capabilities and production integrations remain to be implemented. Read the following documents in order:
 
 1. [Implementation blueprint](docs/architecture/implementation-blueprint.md)
 2. [Security baseline](docs/security/security-baseline.md)
